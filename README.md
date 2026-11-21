@@ -1,5 +1,7 @@
 # Lux Security Audits
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/audits&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/audits&ref=main&action=edit)
+
 This directory contains security audit reports for Lux ecosystem smart contracts.
 
 ## Audits
