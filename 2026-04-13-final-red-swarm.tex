@@ -52,7 +52,7 @@
 \begin{document}
 
 \section{Final Red Team Audit:
-luxfi/precompile}\label{final-red-team-audit-luxfiprecompile}
+lux.network/precompile}\label{final-red-team-audit-luxfiprecompile}
 
 \textbf{Date}: 2026-04-13 \textbf{Scope}: 33 canonical precompiles
 across all 11 layers \textbf{Commits}: c81f2b3 (red-flagged fixes),
@@ -86,7 +86,7 @@ split}\label{critical-c-01-ml-kem-encapsulate-uses-cryptorand----consensus-split
   \texttt{encapsulate()} at line 201 calls \texttt{pk.Encapsulate()}
   with no seed parameter.
 \item
-  \texttt{luxfi/crypto/mlkem.PublicKey.Encapsulate()} internally uses
+  \texttt{lux.network/crypto/mlkem.PublicKey.Encapsulate()} internally uses
   \texttt{crypto/rand.Reader} to generate the encapsulation randomness.
 \item
   Each validator generates different randomness, producing different
@@ -108,7 +108,7 @@ produces a different output. Immediate liveness failure. \textbf{PoC}:
 pattern to HPKE). Use \texttt{deriveEffectiveSeed(caller,\ seed)} and
 feed the result into
 \texttt{mlkem.EncapsulateDeterministic(pk,\ derivedSeed)}. If
-\texttt{luxfi/crypto/mlkem} does not expose a deterministic variant, add
+\texttt{lux.network/crypto/mlkem} does not expose a deterministic variant, add
 one. \textbf{Verified by}: Direct code trace. \texttt{pk.Encapsulate()}
 has no seed parameter; the underlying Kyber implementation samples from
 \texttt{crypto/rand}.

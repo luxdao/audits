@@ -1,6 +1,6 @@
 # Lux Security Audits
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/audits&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/audits&ref=main&action=edit)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/audits&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/audits&ref=main&action=edit)
 
 This directory contains security audit reports for Lux ecosystem smart contracts.
 
@@ -9,7 +9,7 @@ This directory contains security audit reports for Lux ecosystem smart contracts
 | Date | Project | Tests | Critical | High | Medium | Status |
 |------|---------|-------|----------|------|--------|--------|
 | 2026-03-25 | standard + liquid + liquidity | 1,383 pass | 15 | 13 | 10 | Complete |
-| 2026-01-30 | @luxfi/standard | 832 pass | 25 | 41 | 40 | Complete |
+| 2026-01-30 | @luxdao/standard | 832 pass | 25 | 41 | 40 | Complete |
 
 ## Directory Structure
 

@@ -875,7 +875,7 @@ lane (LP-075), real Corona share verification for the RT lane
 is a ceremonial signature. If real BLS is not ready by 2025-12-25, the
 launch must NOT enable on-chain quorum aggregation in QuasarGPU --- fall
 back to host-side verification using vetted libraries
-(\texttt{luxfi/crypto}).
+(\texttt{lux.network/crypto}).
 
 \textbf{Must-fix pre-launch}: YES --- without this, consensus is
 theater.
@@ -1424,7 +1424,7 @@ LP-010 §"Forbidden Patterns" says QuasarSTM must not use:
   \textbf{Q3.0-STM-008} --- CUDA verify\_signature\_stub. One-line
   forgery. Replace with the same HMAC-keccak path as Metal, OR
   (preferred) gate the round-finalization on host-side signature
-  verification using \texttt{luxfi/crypto}.
+  verification using \texttt{lux.network/crypto}.
 \item
   \textbf{Q3.0-STM-009} --- hardcoded master secret. Rip out the
   HMAC-keccak verifier entirely; either ship real BLS/Corona/MLDSA by
@@ -1488,7 +1488,7 @@ Re-test required after fixes for:
   execution within Block-STM constraints.
 \item
   Real signature verifiers in all three lanes --- must use
-  \texttt{luxfi/crypto} and reject the test suite\textquotesingle s
+  \texttt{lux.network/crypto} and reject the test suite\textquotesingle s
   HMAC-keccak forgeries.
 \end{itemize}
 

@@ -264,7 +264,7 @@ LP\textquotesingle s threat model violated by construction.
 requires either (a) real BLS/Corona/Groth16 verifiers
 (v0.43+v0.44+v0.45 collapsed into v0.38a), or (b) a substrate that
 hard-rejects all cert-lane traffic and runs only the BLS classical lane
-via the existing luxfi/consensus Go path.} Option (b) is achievable in
+via the existing lux.network/consensus Go path.} Option (b) is achievable in
 days; option (a) is the proper fix and what the LP claims is the launch
 state.
 
@@ -372,7 +372,7 @@ BLS aggregate verifier (LP-075). The metal kernel
 as the future home. If real BLS isn\textquotesingle t ready by
 activation, the GPU vote path must be disabled entirely and consensus
 must run from the Go implementation in
-\texttt{luxfi/consensus/protocol/quasar/}.
+\texttt{lux.network/consensus/protocol/quasar/}.
 
 \textbf{Must-fix pre-launch}: Yes.
 
@@ -1893,7 +1893,7 @@ land if necessary, downgrading to BLS-only consensus until then.
   verifiers land. Fix CERT-001..CERT-010 and CERT-021..CERT-024.
 \item
   \textbf{Path B (fallback)}: Disable the GPU cert-lane entirely. Run
-  consensus from \texttt{luxfi/consensus/protocol/quasar/} (Go
+  consensus from \texttt{lux.network/consensus/protocol/quasar/} (Go
   implementation) with real BLS / Corona / ML-DSA verifiers. The GPU
   substrate runs only execution (Block-STM, EVM fibers) with no role in
   vote aggregation.

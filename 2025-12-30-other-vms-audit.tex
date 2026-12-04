@@ -187,7 +187,7 @@ LOW & \textbf{Placeholder chain clients} - No actual chain connectivity
 \tightlist
 \item
   Integrate actual threshold CMP keygen/sign from
-  \texttt{github.com/luxfi/threshold}
+  \texttt{lux.network/threshold}
 \item
   Implement proper bond verification via P-Chain queries
 \item
@@ -348,7 +348,7 @@ files \\
 \begin{itemize}
 \tightlist
 \item
-  Uses \texttt{github.com/luxfi/crypto/mlkem} for real ML-KEM-768/1024
+  Uses \texttt{lux.network/crypto/mlkem} for real ML-KEM-768/1024
 \item
   Mode selection based on algorithm version
 \item
@@ -436,7 +436,7 @@ signer.go:180 \\
 \begin{itemize}
 \tightlist
 \item
-  Real ML-DSA via \texttt{github.com/luxfi/crypto/mldsa}
+  Real ML-DSA via \texttt{lux.network/crypto/mldsa}
 \item
   Supports NIST security levels 2, 3, 5
 \item
@@ -762,7 +762,7 @@ Severity & Finding & Location \\
 \endlastfoot
 HIGH & \textbf{No block consensus} - Blocks defined but not
 built/verified & Block struct \\
-HIGH & \textbf{External dependency} - Relies on github.com/luxfi/ai
+HIGH & \textbf{External dependency} - Relies on lux.network/ai
 package & vm.go:34-36 \\
 MEDIUM & \textbf{Trust score threshold} - MinTrustScore of 50 may be too
 low & DefaultConfig \\

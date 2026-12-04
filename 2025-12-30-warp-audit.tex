@@ -243,7 +243,7 @@ Analysis}\label{1-protocol-security-analysis}
 \end{Shaded}
 \item
   \textbf{{[}GOOD{]} Standard BLS Aggregation}: Uses
-  \texttt{github.com/luxfi/crypto/bls} for signature aggregation and
+  \texttt{lux.network/crypto/bls} for signature aggregation and
   verification.
 \end{enumerate}
 
@@ -426,7 +426,7 @@ would be trivially decryptable.
 \tightlist
 \item
   Complete ML-KEM integration with \texttt{cloudflare/circl} or
-  \texttt{luxfi/crypto/mlkem}
+  \texttt{lux.network/crypto/mlkem}
 \item
   Use \texttt{crypto/aes} and \texttt{crypto/cipher} for AES-256-GCM
 \item
@@ -653,7 +653,7 @@ Production)}\label{51-critical-must-fix-before-production}
   \item
     Implement proper MLWE-based key aggregation
   \item
-    Add integration tests with actual \texttt{github.com/luxfi/corona}
+    Add integration tests with actual \texttt{lux.network/corona}
     library
   \end{itemize}
 \item
@@ -864,7 +864,7 @@ before any production use} of Warp 1.5 features.
   Add feature flags to explicitly disable post-quantum features
 \item
   Complete integration with \texttt{cloudflare/circl} and
-  \texttt{luxfi/corona}
+  \texttt{lux.network/corona}
 \item
   Add comprehensive integration tests for all signature types
 \end{enumerate}
